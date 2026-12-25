@@ -10,7 +10,7 @@
 
 *Dream big, keep learning, and reach beyond the clouds.*
 
-[🌤️ Visit my portfolio](https://m-maymyat.github.io/M-Maymyat/) · [💻 Projects](#-featured-projects) · [☁️ About me](#-about-me)
+[🌤️ Visit my portfolio](https://m-maymyat.github.io/) · [💻 Projects](#-featured-projects) · [☁️ About me](#-about-me)
 
 </div>
 
@@ -45,7 +45,7 @@ Currently exploring Cloud Computing, Networking, Infrastructure, Cisco and CCNA 
 ## 🌈 Let's Connect
 
 - GitHub: [@M-Maymyat](https://github.com/M-Maymyat)
-- Portfolio: [Above the Clouds](https://m-maymyat.github.io/M-Maymyat/)
+- Portfolio: [Above the Clouds](https://m-maymyat.github.io/)
 
 ---
 
