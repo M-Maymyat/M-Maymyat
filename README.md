@@ -1,6 +1,10 @@
 <div align="center">
+  <img src="sky-banner.svg" width="100%" alt="May Myat Mon — Above the Clouds, a dreamy blue sky banner" />
+</div>
 
-# ☁️ May Myat Mon
+<div align="center">
+
+# ☁️ Welcome to My Sky!
 
 **Digital Technology Innovation Student | Aspiring Cloud Engineer**
 
