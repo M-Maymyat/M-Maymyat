@@ -1,5 +1,6 @@
-
 <div align="center">
+  <img src="sky banner.png" width="100%" alt="Dreamy blue sky with clouds">
+</div>
 
 # ☁️ Welcome to My Sky!
 
